@@ -6,6 +6,18 @@ Ask questions about a company's employee database in **plain English**. A LangCh
 
 ---
 
+## 📸 Screenshots
+
+**Start page:** live database stats and a getting-started guide
+
+![Start page](Images/pic1.png)
+
+**Chatting with the database:** the agent shows each SQL step it runs, then answers
+
+![Chat with the database](Images/pic2.png)
+
+---
+
 ## ✨ Features
 
 - **Natural-language → SQL** with a LangChain SQL agent (`tool-calling` mode)
@@ -26,6 +38,7 @@ langchain-chat-with-SQL-DB/
 ├── app.py          # Streamlit chat app (LLM + SQL agent + UI)
 ├── sqlite.py       # Generates employee.db with 100,000 employees
 ├── employee.db     # SQLite database (created by sqlite.py)
+├── Images/         # Screenshots used in this README
 └── README.md
 ```
 
